@@ -1,17 +1,14 @@
-# Welcome to MkDocs
+# Inicio
+Soy **Álvaro Aliaño**
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Bienvenidos a mi pagina web creada con **MkDocs** 
 
-## Commands
+## ¿Qué es esto?
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+Esto es un sitio web creado para la practica de githb y mkdocs en la que practicaremos como utilizar comandos para github y markdown
 
-## Project layout
+> "La documentacion es tan importante como el código." - Alvaro Aliaño
+---
+Navega por las secciones usando el menú superior
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+

@@ -1,1 +1,6 @@
-site_name: My Docs
+site_name: Practica Alvaro
+nav:
+  - Inicio: index.md
+  - Sobre mi: sobre-mi.md
+  - Aficiones: aficiones.md
+theme: readthedocs
